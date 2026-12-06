@@ -1,0 +1,22 @@
+{
+  "name": "mizuki-md",
+  "version": "19.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Comunidade, organização e segurança",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/mare-bootstrap.js",
+    "check": "node --check src/mare-audio.js && node --check src/mare-banners.js && node --check src/mare-bootstrap.js && node --check src/mare-brand.js && node --check src/mare-build.js && node --check src/mare-commands.js && node --check src/mare-connection.js && node --check src/mare-core.js && node --check src/mare-database.js && node --check src/mare-dispatch.js && node --check src/mare-doctor.js && node --check src/mare-extended.js && node --check src/mare-extras.js && node --check src/mare-features.js && node --check src/mare-identity.js && node --check src/mare-linkfilter.js && node --check src/mare-login.js && node --check src/mare-media.js && node --check src/mare-native.js && node --check src/mare-technology.js && node --check src/mare-utilities.js && node --check src/mare-group-events.js && node --check src/mare-administration.js && node --check src/mare-independent.js && node --check src/mare-expansion.js && node --check src/mare-permissions.js && node --check src/mare-terminal.js && node --check src/mare-profiles.js && node --check src/mare-exclusive.js",
+    "doctor": "node src/mare-doctor.js",
+    "build": "node src/mare-build.js"
+  },
+  "dependencies": {
+    "baileys": "7.0.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "0.12.0",
+    "mysql2": "^3.14.0"
+  }
+}
